@@ -38,13 +38,12 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/purenandpackages_pref.txt:system/etc/purenandpackages_pref.txt \
     $(LOCAL_PATH)/proprietary/etc/somxreg.conf:system/etc/somxreg.conf \
     $(LOCAL_PATH)/proprietary/etc/spn-conf.xml:system/etc/spn-conf.xml \
-    $(LOCAL_PATH)/proprietary/etc/thermalSensorsConfig.xml:system/etc/thermalSensorsConfig.xml 
+    $(LOCAL_PATH)/proprietary/etc/thermalSensorsConfig.xml:system/etc/thermalSensorsConfig.xml \
     $(LOCAL_PATH)/proprietary/etc/gps.xml:system/etc/gps.xml \
     $(LOCAL_PATH)/proprietary/etc/gps.cer:system/bin/gps.cer
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/sensors.sc8830.so:system/lib/hw/sensors.sc8830.so \
-    $(LOCAL_PATH)/proprietary/lib/hw/gps.default.so:system/lib/hw/gps.default.so \
     $(LOCAL_PATH)/proprietary/lib/libSamsungMusic_v5.so:system/lib/libSamsungMusic_v5.so \
     $(LOCAL_PATH)/proprietary/lib/libSamsungPreProcess.so:system/lib/libSamsungPreProcess.so \
     $(LOCAL_PATH)/proprietary/lib/libSoundAlive_VSP_ver315b_arm.so:system/lib/libSoundAlive_VSP_ver315b_arm.so \
@@ -100,7 +99,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libvariablespeed.so:system/lib/libvariablespeed.so \
     $(LOCAL_PATH)/proprietary/lib/libvtmanager.so:system/lib/libvtmanager.so \
     $(LOCAL_PATH)/proprietary/lib/libvtstack.so:system/lib/libvtstack.so \
-    $(LOCAL_PATH)/libwrappergps.so:system/lib/libwrappergps.so \
     $(LOCAL_PATH)/proprietary/lib/modules/pskey_bt.txt:system/lib/modules/pskey_bt.txt \
     $(LOCAL_PATH)/proprietary/lib/soundfx/libaudioeffectoffload.so:system/lib/soundfx/libaudioeffectoffload.so \
     $(LOCAL_PATH)/proprietary/lib/soundfx/libaudiosa_sec.so:system/lib/soundfx/libaudiosa_sec.so \
