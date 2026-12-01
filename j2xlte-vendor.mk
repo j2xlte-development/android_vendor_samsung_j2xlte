@@ -56,7 +56,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/lib_SoundAlive_3DPosition_ver107.so:system/lib/lib_SoundAlive_3DPosition_ver107.so \
     $(LOCAL_PATH)/proprietary/lib/lib_SoundAlive_SRC192_ver205.so:system/lib/lib_SoundAlive_SRC192_ver205.so \
     $(LOCAL_PATH)/proprietary/lib/lib_SoundAlive_play_plus_ver126a.so:system/lib/lib_SoundAlive_play_plus_ver126a.so \
-    $(LOCAL_PATH)/proprietary/lib/lib_SoundAlive_ver118t.so:system/lib/lib_SoundAlive_ver118t.so \
     $(LOCAL_PATH)/proprietary/lib/lib_soundaliveresampler.so:system/lib/lib_soundaliveresampler.so \
     $(LOCAL_PATH)/proprietary/lib/libaccauthentication_jni.so:system/lib/libaccauthentication_jni.so \
     $(LOCAL_PATH)/proprietary/lib/libatparser.so:system/lib/libatparser.so \
@@ -96,7 +95,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/libsoundspeed.so:system/lib/libsoundspeed.so \
     $(LOCAL_PATH)/proprietary/lib/libspdkeygen.so:system/lib/libspdkeygen.so \
     $(LOCAL_PATH)/proprietary/lib/libsprdftms.so:system/lib/libsprdftms.so \
-    $(LOCAL_PATH)/proprietary/lib/libvariablespeed.so:system/lib/libvariablespeed.so \
     $(LOCAL_PATH)/proprietary/lib/libvtmanager.so:system/lib/libvtmanager.so \
     $(LOCAL_PATH)/proprietary/lib/libvtstack.so:system/lib/libvtstack.so \
     $(LOCAL_PATH)/proprietary/lib/modules/pskey_bt.txt:system/lib/modules/pskey_bt.txt \
