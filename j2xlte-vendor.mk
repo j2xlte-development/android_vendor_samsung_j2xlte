@@ -20,8 +20,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/bin/scs:system/bin/scs \
     $(LOCAL_PATH)/proprietary/bin/smdexe:system/bin/smdexe \
     $(LOCAL_PATH)/proprietary/bin/sprdSleepLog:system/bin/sprdSleepLog \
-    $(LOCAL_PATH)/proprietary/bin/wlandutservice:system/bin/wlandutservice \
-    $(LOCAL_PATH)/proprietary/bin/gpsd:system/bin/gpsd 
+    $(LOCAL_PATH)/proprietary/bin/wlandutservice:system/bin/wlandutservice
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/.omxregister:system/etc/.omxregister \
@@ -38,14 +37,14 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/etc/purenandpackages_pref.txt:system/etc/purenandpackages_pref.txt \
     $(LOCAL_PATH)/proprietary/etc/somxreg.conf:system/etc/somxreg.conf \
     $(LOCAL_PATH)/proprietary/etc/spn-conf.xml:system/etc/spn-conf.xml \
-    $(LOCAL_PATH)/proprietary/etc/thermalSensorsConfig.xml:system/etc/thermalSensorsConfig.xml \
-    $(LOCAL_PATH)/proprietary/etc/gps.xml:system/etc/gps.xml \
-    $(LOCAL_PATH)/proprietary/etc/gps.cer:system/bin/gps.cer
+    $(LOCAL_PATH)/proprietary/etc/thermalSensorsConfig.xml:system/etc/thermalSensorsConfig.xml
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/proprietary/lib/hw/sensors.sc8830.so:system/lib/hw/sensors.sc8830.so \
     $(LOCAL_PATH)/proprietary/lib/libSamsungMusic_v5.so:system/lib/libSamsungMusic_v5.so \
     $(LOCAL_PATH)/proprietary/lib/libSamsungPreProcess.so:system/lib/libSamsungPreProcess.so \
+    $(LOCAL_PATH)/proprietary/lib/libSamsungPostProcessConvertor.so:system/lib/libSamsungPostProcessConvertor.so \
+    $(LOCAL_PATH)/proprietary/lib/libsecaudioinfo.so:system/lib/libsecaudioinfo.so \
     $(LOCAL_PATH)/proprietary/lib/libSoundAlive_VSP_ver315b_arm.so:system/lib/libSoundAlive_VSP_ver315b_arm.so \
     $(LOCAL_PATH)/proprietary/lib/lib_DNSe_EP_ver216c.so:system/lib/lib_DNSe_EP_ver216c.so \
     $(LOCAL_PATH)/proprietary/lib/lib_SA_GoogleFX_ver119k.so:system/lib/lib_SA_GoogleFX_ver119k.so \
